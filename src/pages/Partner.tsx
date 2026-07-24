@@ -269,7 +269,7 @@ export default function Partner() {
         <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-left">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
             <img 
-              src="https://lh3.googleusercontent.com/aida/AP1WRLuznF-35WmZVjoBt-3_hwsQ_Qd8QZBcG6eZQnM5rMoJ7tmQudl_Smjux3MRBcEfJrIvixOHafX65Km5MCsOrvDKt4-aTt18ulxj9hiW0LrNTQ5geGyeSpQGd-KvZ6Qh8bOTUgICm7z6lFHRSxhei7rzsKBci9xawXQ1zw_JhWU-wtw6DgEPeNT9i4HLtWs6fzW3TNcOOQzH1ux8pETTLByXVIVUX9Epnhf2jSK5TCiciOFo-gxxHSBAaXRs" 
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3FY74r3yBFKUohyYGGiTenZ6C6zNrq2P3Oj8YKrVZmCslxYRHWD9CuX2BFy7cGMWqrU0sB2PSJF0llea0zvA3g1w4IwMsoHrWbxNGLlxfTB4Tlfg1D7C5lHmdorGg4ND4kPIfGIKuXD88kGhC6wSUBKgGlWTXPLQrP-F5Cw3scsknNB3UDsaVlg0QILuQn03POxlTkXdUXGhdUKXKVqQL_YZZ_yqLz-jlM6t3gaDqaKMB2Ka4qh9kSAUJUVBQ43pTHKXTBj39q8U1" 
               alt="organized rows of heavy machinery spare parts and components on high-quality metal shelving" 
               className="w-full lg:w-1/2 h-80 object-cover grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-700 rounded-sm"
               loading="lazy"
