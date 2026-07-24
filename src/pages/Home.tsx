@@ -268,7 +268,7 @@ export default function Home() {
           <div className="mb-8 bg-white p-4 md:p-6 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.4)] border border-white/20 flex items-center justify-center max-w-[280px] sm:max-w-[340px] md:max-w-[420px] hover:scale-[1.02] transition-transform duration-300">
             <img 
               className="h-20 sm:h-24 md:h-28 object-contain" 
-              src="/logo_clean_white.png" 
+              src="./logo_clean_white.png" 
               alt={`${companyData.name} Official Logo`} 
             />
           </div>
