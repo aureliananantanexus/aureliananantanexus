@@ -18,6 +18,7 @@ export const leadershipData: Leader[] = [
     phone: "+91 73678 87552",
     email: "aureliananantanexus@gmail.com",
     location: "CASA FLOREA, PALAVA DOWNTOWN, Mumbai - 421204",
+    imageUrl: "./vibha_pandey.jpg",
     bioTitle: "Executive Leadership & Corporate Governance",
     bioParagraphs: [
       "Vibha Pandey serves as Director of Aurelian Ananta Nexus Private Limited, overseeing corporate governance, compliance, and organizational health across all industrial divisions.",
