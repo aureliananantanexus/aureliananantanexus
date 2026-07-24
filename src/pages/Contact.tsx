@@ -139,11 +139,11 @@ export default function Contact() {
                     <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-surface-container rounded-sm text-primary">
                       <span className="material-symbols-outlined">mail</span>
                     </div>
-                    <div>
+                    <div className="min-w-0 flex-1">
                       <p className="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider mb-1 font-semibold">
                         Email
                       </p>
-                      <p className="text-body-lg text-primary font-semibold">
+                      <p className="text-body-lg text-primary font-semibold break-all">
                         <a href={`mailto:${companyData.email}`} className="hover:underline">
                           {companyData.email}
                         </a>
@@ -155,11 +155,11 @@ export default function Contact() {
                     <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-surface-container rounded-sm text-primary">
                       <span className="material-symbols-outlined">location_on</span>
                     </div>
-                    <div>
+                    <div className="min-w-0 flex-1">
                       <p className="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider mb-1 font-semibold">
                         Head Office
                       </p>
-                      <p className="text-body-md text-on-surface leading-relaxed">
+                      <p className="text-body-md text-on-surface leading-relaxed break-words">
                         {companyData.address}
                       </p>
                     </div>

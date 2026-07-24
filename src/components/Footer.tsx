@@ -90,7 +90,7 @@ export default function Footer() {
                 {companyData.phone}
               </a>
             </p>
-            <p className="text-white/60 font-body-md">
+            <p className="text-white/60 font-body-md break-all">
               <a href={`mailto:${companyData.email}`} className="hover:underline">
                 {companyData.email}
               </a>

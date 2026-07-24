@@ -164,15 +164,15 @@ export default function About() {
                 </h2>
                 
                 <div className="space-y-4 pt-6 border-t border-outline-variant/60">
-                  <div className="flex items-center gap-4">
-                    <span className="material-symbols-outlined text-secondary">mail</span>
-                    <a href={`mailto:${leader.email}`} className="font-label-md text-label-md text-on-surface hover:text-secondary hover:underline transition-colors">
+                  <div className="flex items-start gap-4">
+                    <span className="material-symbols-outlined text-secondary shrink-0 mt-0.5">mail</span>
+                    <a href={`mailto:${leader.email}`} className="font-label-md text-label-md text-on-surface hover:text-secondary hover:underline transition-colors break-all">
                       {leader.email}
                     </a>
                   </div>
                   <div className="flex items-start gap-4">
-                    <span className="material-symbols-outlined text-secondary">location_on</span>
-                    <span className="font-label-md text-label-md text-on-surface leading-relaxed text-left">
+                    <span className="material-symbols-outlined text-secondary shrink-0 mt-0.5">location_on</span>
+                    <span className="font-label-md text-label-md text-on-surface leading-relaxed text-left break-words">
                       {leader.location}
                     </span>
                   </div>

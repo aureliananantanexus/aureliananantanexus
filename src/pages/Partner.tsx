@@ -220,10 +220,10 @@ export default function Partner() {
                 </div>
                 
                 <div className="flex items-start gap-4">
-                  <span className="material-symbols-outlined text-secondary mt-1">mail</span>
-                  <div>
+                  <span className="material-symbols-outlined text-secondary mt-1 shrink-0">mail</span>
+                  <div className="min-w-0 flex-1">
                     <h5 className="font-bold text-primary text-base">Partnership Inquiry</h5>
-                    <p className="text-on-surface-variant text-sm mt-1">
+                    <p className="text-on-surface-variant text-sm mt-1 break-all">
                       <a href={`mailto:${companyData.partnerEmail}`} className="hover:underline text-secondary font-semibold">
                         {companyData.partnerEmail}
                       </a>
