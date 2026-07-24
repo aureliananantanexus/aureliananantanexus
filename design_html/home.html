@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d3e4fe",
+                        "outline": "#75777d",
+                        "primary-fixed-dim": "#bcc7de",
+                        "surface-tint": "#545f73",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8fafc",
+                        "primary-fixed": "#d8e3fb",
+                        "on-tertiary-fixed": "#0b1c30",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#111c2d",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-container": "#785a1a",
+                        "on-tertiary-fixed-variant": "#38485d",
+                        "surface-container": "#f1f5f9",
+                        "secondary": "#c5a059",
+                        "on-background": "#1e293b",
+                        "background": "#f8fafc",
+                        "on-surface": "#1e293b",
+                        "inverse-primary": "#bcc7de",
+                        "surface-bright": "#ffffff",
+                        "tertiary": "#041528",
+                        "primary": "#091426",
+                        "surface-container-low": "#f2f4f6",
+                        "inverse-surface": "#2d3133",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#8191a9",
+                        "on-primary-fixed-variant": "#3c475a",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary-container": "#1a2a3e",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "outline-variant": "#cbd5e1",
+                        "secondary-container": "#f1e4cc",
+                        "secondary-fixed": "#c5a059",
+                        "primary-container": "#1e293b",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "tertiary-fixed-dim": "#b7c8e1",
+                        "surface-dim": "#d8dadc",
+                        "on-primary-container": "#8590a6",
+                        "on-surface-variant": "#475569",
+                        "on-secondary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-md": ["JetBrains Mono"],
+                        "label-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.08em", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+        .gold-border-glow:hover {
+            box-shadow: 0 10px 30px -10px rgba(197, 160, 89, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-container">
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop py-4 flex justify-between items-center">
+<div class="h-10 md:h-12 flex items-center">
+<img alt="Aurelian Ananta Nexus Logo" class="h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Ru5JOQjyZaR92MKcfWMzwxs4i4nBrjAVhlBRbvcZdm-2n2ttdQZo02Kf_CA92x4Z6QIqdOxDOEngmdEqU3zVYCdODXW2LDKBRtJFJ9Mb2gAm14jHi4iogGEHPg0Ja5pUeacq2ickfdq_h1O1GVlGvYw9ps0ImBUP3aKMqV9IK4ltXT7hiHoyMJwJOSQVgsSKo_65Eli9FBOAU6Kf7eAOM5dPBPonWJ9mf5eASsK7eZlClaKMu9BwQzO9QEyHKugB_uba01ES9A5W"/>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md uppercase" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">Contact Us</a>
+<button class="ml-4 bg-primary text-on-primary px-8 py-2 font-label-md text-label-md uppercase tracking-widest hover:bg-on-primary-container transition-all active:scale-95">
+                Get Quote
+            </button>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop overflow-hidden" style="background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDR22BJw-C8ONqD9UyTp7YUlw3fxd-aJesxx00A1fhth0hOftXOPNcIWAB0_IYRsZ-FvzratYOdpW6ux3ikiQTnvhdFjZ3oF0kdN8lCm_kVPfUFaV3jKfGMUH7gxJDGAWxOhJPKkJn5DaGYSlwowC0wNnKMEZxUDc_nCH2WE92Ii5MBM7Pr7WIbGdZiISsNuvvnrkKeY9T_KPSwaHr1otDenW-yXplT9msYPx7c1WuuPt72ysqDPQIWsqP3W9UY0_TAOsVJ3064DGVg'); background-size: cover; background-position: center;">
+<div class="absolute top-0 right-0 w-1/3 h-1/3 bg-secondary/5 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 w-1/3 h-1/3 bg-primary/5 blur-[120px] rounded-full"></div>
+<div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
+<div class="mb-12">
+<img class="h-48 md:h-64 object-contain" data-alt="Official Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0jefVOGaUcbIAq5ZbOJ5dp_9825hSJnHaylk_pBq5X_jXeyUPrQ6ORsl7gOsepq9Kq6L6IO5kLjHWmcg0kpNULwWEHtQMGQfKY7gmPoetq8aV54unpt5STqkk9GS5gpIt20est9eTn4Cz0UVEXutFl8N4AbFxouDXViKjHb62i5FFmN2JJfSbGzmqUisOtmiIdnmZYEdQ0HXSF3KoXGRxZTRzEci_9AWXv-aq7GsAYygzq86J9nBSYi-uSvjldKsX9kK9bONhnKHb"/>
+</div>
+<h1 class="font-headline-lg text-headline-lg md:text-[56px] text-on-surface mb-6 leading-tight uppercase">
+                AURELIAN ANANTA <br/>
+<span class="text-secondary">NEXUS PVT. LTD.</span>
+</h1>
+<div class="flex flex-wrap justify-center items-center gap-4 mb-12">
+<span class="text-on-surface-variant font-label-md text-label-sm tracking-[0.2em] uppercase">Engineering Tomorrow</span>
+<span class="w-1 h-1 bg-secondary rounded-full"></span>
+<span class="text-on-surface-variant font-label-md text-label-sm tracking-[0.2em] uppercase">Powering Possibilities</span>
+<span class="w-1 h-1 bg-secondary rounded-full"></span>
+<span class="text-on-surface-variant font-label-md text-label-sm tracking-[0.2em] uppercase">Delivering Excellence</span>
+</div>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-primary text-on-primary px-12 py-4 font-label-md text-label-md uppercase tracking-widest shadow-xl hover:shadow-primary/20 hover:-translate-y-1 transition-all">
+                    Explore Our Services
+                </button>
+<button class="border-2 border-primary text-primary px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-primary/5 transition-all">
+                    Request a Quote
+                </button>
+</div>
+</div>
+</section><section class="py-20 bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Vision Card -->
+<div class="bg-white p-12 border-l-4 border-secondary shadow-xl hover:shadow-primary/10 transition-all">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl">visibility</span>
+<h2 class="font-headline-md text-headline-md text-primary">Our Vision</h2>
+</div>
+<p class="text-on-surface-variant text-body-lg leading-relaxed">
+                To be the global benchmark in engineering excellence, pioneering sustainable and innovative infrastructure solutions that empower industries and enrich communities for generations to come.
+            </p>
+</div>
+<!-- Mission Card -->
+<div class="bg-white p-12 border-l-4 border-primary shadow-xl hover:shadow-primary/10 transition-all">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">rocket_launch</span>
+<h2 class="font-headline-md text-headline-md text-primary">Our Mission</h2>
+</div>
+<p class="text-on-surface-variant text-body-lg leading-relaxed">
+                We deliver high-precision industrial services and infrastructure projects through technical mastery, unwavering safety standards, and a commitment to operational integrity, ensuring our partners achieve unparalleled growth and efficiency.
+            </p>
+</div>
+</div>
+</section>
+<!-- Services Grid Section -->
+<section class="py-32 bg-white px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+<div class="max-w-2xl">
+<p class="text-secondary font-label-md text-label-md tracking-widest mb-4 uppercase">CORE CAPABILITIES</p>
+<h2 class="font-headline-lg text-headline-lg text-primary">Industrial &amp; Technical Infrastructure Solutions</h2>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant mx-8 mb-4 hidden md:block"></div>
+<p class="text-on-surface-variant font-body-lg max-w-sm">Specialized expertise across energy, construction, and heavy industrial operations globally.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- HEMM -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">engineering</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">HEMM</h3>
+<p class="text-on-surface-variant text-body-md">Heavy Earth Moving Machinery operations and maintenance for large-scale mining and construction.</p>
+</div>
+<!-- Solar EPC -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">solar_power</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">SOLAR EPC</h3>
+<p class="text-on-surface-variant text-body-md">End-to-end solar engineering, procurement, and construction for renewable energy transitions.</p>
+</div>
+<!-- Civil Construction -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">construction</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">CIVIL CONSTRUCTION</h3>
+<p class="text-on-surface-variant text-body-md">Advanced infrastructure development and structural engineering projects delivered with precision.</p>
+</div>
+<!-- Manpower Management -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">groups</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">MANPOWER MANAGEMENT</h3>
+<p class="text-on-surface-variant text-body-md">Strategic skilled labor sourcing and operational personnel management for industrial sectors.</p>
+</div>
+<!-- Renewable Energy -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">eco</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">RENEWABLE ENERGY</h3>
+<p class="text-on-surface-variant text-body-md">Innovative sustainable energy solutions including wind and hydro power integration strategies.</p>
+</div>
+<!-- Trading -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">handshake</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">TRADING</h3>
+<p class="text-on-surface-variant text-body-md">Global procurement and trade of industrial commodities and high-performance equipment.</p>
+</div>
+<!-- Spare Parts -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">settings</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">HEAVY SPARE PARTS</h3>
+<p class="text-on-surface-variant text-body-md">Reliable supply chain for critical industrial components and heavy machinery parts.</p>
+</div>
+<!-- Consulting -->
+<div class="group bg-surface-container p-8 border border-transparent hover:border-secondary transition-all gold-border-glow flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 group-hover:scale-110 transition-transform inline-block">insights</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">PROJECT CONSULTANCY</h3>
+<p class="text-on-surface-variant text-body-md">Strategic advisory and technical feasibility studies for complex industrial undertakings.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Reach Section -->
+<section class="relative bg-surface py-32 overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none grayscale contrast-125">
+<div class="w-full h-full bg-cover bg-center" data-alt="Global Map" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCV1EIoYzF9eMys1wzxpVeQkUaw_uB_qNkF31an6nPkn7hL6ZLEofTEM_TuioTIwk55PooEi3siPAweg0FaZv91Z9OJ8Qt9mVfui7cdZlZCVSBJl0MKT6-fysw0yqtdW9znVmfDHkBrWMdiS6xoVI2Cakjud0lcZbrHRgziFnidxnYNuyNqezeuBfAvFh6xlbrQ2zlYVWlZeZXXYG0HyrYzhOqLM-iu1Re2hUAf_ZVMmKU98aXoOFviPuFlJpL75URK48AIGR9WlaPP');"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 gap-24 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Our Global Operations Network</h2>
+<p class="text-on-surface-variant text-body-lg mb-12 leading-relaxed">
+                    With an established presence across three continents and a robust logistical backbone, Aurelian Ananta Nexus ensures that engineering excellence has no borders. We connect high-tech solutions with industrial needs globally.
+                </p>
+<div class="grid grid-cols-2 gap-12">
+<div class="border-l-4 border-secondary pl-6">
+<div class="text-headline-md font-headline-md text-primary mb-1">15+</div>
+<div class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider">Countries Reached</div>
+</div>
+<div class="border-l-4 border-secondary pl-6">
+<div class="text-headline-md font-headline-md text-primary mb-1">200+</div>
+<div class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider">Industrial Projects</div>
+</div>
+<div class="border-l-4 border-secondary pl-6">
+<div class="text-headline-md font-headline-md text-primary mb-1">5k+</div>
+<div class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider">Skilled Workforce</div>
+</div>
+<div class="border-l-4 border-secondary pl-6">
+<div class="text-headline-md font-headline-md text-primary mb-1">98%</div>
+<div class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider">Client Retention</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-white border-t border-outline-variant py-20">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-16 items-start">
+<div class="space-y-8">
+<div class="h-12 flex items-center">
+<img alt="Logo" class="h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Ru5JOQjyZaR92MKcfWMzwxs4i4nBrjAVhlBRbvcZdm-2n2ttdQZo02Kf_CA92x4Z6QIqdOxDOEngmdEqU3zVYCdODXW2LDKBRtJFJ9Mb2gAm14jHi4iogGEHPg0Ja5pUeacq2ickfdq_h1O1GVlGvYw9ps0ImBUP3aKMqV9IK4ltXT7hiHoyMJwJOSQVgsSKo_65Eli9FBOAU6Kf7eAOM5dPBPonWJ9mf5eASsK7eZlClaKMu9BwQzO9QEyHKugB_uba01ES9A5W"/>
+</div>
+<p class="text-on-surface-variant text-body-md pr-8 leading-relaxed">
+                Leading the industrial revolution with sustainable engineering, expert manpower management, and global trading infrastructure.
+            </p>
+<div class="flex gap-4">
+<a class="w-12 h-12 border border-outline-variant flex items-center justify-center text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-12 h-12 border border-outline-variant flex items-center justify-center text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-6">
+<h4 class="text-primary font-label-md text-label-md tracking-widest uppercase">Expertise</h4>
+<ul class="space-y-3">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">HEMM Operations</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Solar EPC Solutions</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Renewable Energy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Heavy Industries</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-primary font-label-md text-label-md tracking-widest uppercase">Company</h4>
+<ul class="space-y-3">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Careers</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Civil Projects</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="space-y-8">
+<h4 class="text-primary font-label-md text-label-md tracking-widest uppercase">Newsletter</h4>
+<p class="text-on-surface-variant text-body-md">Stay updated with our latest industrial projects and global achievements.</p>
+<div class="flex flex-col gap-4">
+<input class="bg-surface border border-outline-variant text-on-surface px-6 py-4 focus:border-secondary focus:ring-0 placeholder:text-outline" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-white py-4 font-bold uppercase tracking-widest hover:bg-secondary transition-colors">Join Nexus</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-20 pt-10 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-on-surface-variant text-label-sm uppercase tracking-widest">© 2024 Aurelian Ananta Nexus Pvt. Ltd. All Rights Reserved.</p>
+<div class="flex gap-12">
+<a class="text-on-surface-variant hover:text-secondary text-label-sm uppercase tracking-widest transition-colors" href="#">Terms &amp; Conditions</a>
+<a class="text-on-surface-variant hover:text-secondary text-label-sm uppercase tracking-widest transition-colors" href="#">Compliance</a>
+</div>
+</div>
+</footer>
+<script>
+    // Parallax logic for subtle map movement
+    window.addEventListener('scroll', () => {
+        const bg = document.querySelector('.bg-cover');
+        if (bg) {
+            const scrollPos = window.pageYOffset;
+            bg.style.transform = `translateY(${scrollPos * 0.05}px)`;
+        }
+    });
+
+    // Interaction for service cards
+    const cards = document.querySelectorAll('.group');
+    cards.forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            card.style.transform = 'translateY(-8px)';
+        });
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'translateY(0px)';
+        });
+    });
+</script>
+</body></html>

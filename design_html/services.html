@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d3e4fe",
+                        "outline": "#75777d",
+                        "primary-fixed-dim": "#bcc7de",
+                        "surface-tint": "#545f73",
+                        "error-container": "#ffdad6",
+                        "surface": "#f7f9fb",
+                        "primary-fixed": "#d8e3fb",
+                        "on-tertiary-fixed": "#0b1c30",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#111c2d",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-container": "#785a1a",
+                        "on-tertiary-fixed-variant": "#38485d",
+                        "surface-container": "#eceef0",
+                        "secondary": "#775a19",
+                        "on-background": "#191c1e",
+                        "background": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "inverse-primary": "#bcc7de",
+                        "surface-bright": "#f7f9fb",
+                        "tertiary": "#041528",
+                        "primary": "#091426",
+                        "surface-container-low": "#f2f4f6",
+                        "inverse-surface": "#2d3133",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#8191a9",
+                        "on-primary-fixed-variant": "#3c475a",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary-container": "#1a2a3e",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "outline-variant": "#c5c6cd",
+                        "secondary-container": "#fed488",
+                        "secondary-fixed": "#ffdea5",
+                        "primary-container": "#1e293b",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "tertiary-fixed-dim": "#b7c8e1",
+                        "surface-dim": "#d8dadc",
+                        "on-primary-container": "#8590a6",
+                        "on-surface-variant": "#45474c",
+                        "on-secondary-fixed": "#261900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-md": ["JetBrains Mono"],
+                        "label-sm": ["JetBrains Mono"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .dot-accent {
+            width: 8px;
+            height: 8px;
+            background-color: #775a19;
+            border-radius: 50%;
+        }
+        .hairline-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #c5c6cd, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop py-4 flex justify-between items-center w-full">
+<div class="h-12 w-auto flex items-center">
+<img alt="Aurelian Ananta Nexus Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Ru5JOQjyZaR92MKcfWMzwxs4i4nBrjAVhlBRbvcZdm-2n2ttdQZo02Kf_CA92x4Z6QIqdOxDOEngmdEqU3zVYCdODXW2LDKBRtJFJ9Mb2gAm14jHi4iogGEHPg0Ja5pUeacq2ickfdq_h1O1GVlGvYw9ps0ImBUP3aKMqV9IK4ltXT7hiHoyMJwJOSQVgsSKo_65Eli9FBOAU6Kf7eAOM5dPBPonWJ9mf5eASsK7eZlClaKMu9BwQzO9QEyHKugB_uba01ES9A5W"/>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">HOME</a>
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md" href="#">SERVICES</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">ABOUT US</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">CONTACT</a>
+</nav>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary/90 active:scale-95 transition-all rounded-DEFAULT">
+                Get Quote
+            </button>
+</div>
+</header>
+<main class="pt-40 pb-24">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop mb-24">
+<div class="flex flex-col items-center text-center max-w-4xl mx-auto">
+<div class="dot-accent mb-6"></div>
+<h1 class="text-headline-lg font-headline-lg text-primary mb-8 leading-tight">Engineering Tomorrow, Powering Possibilities</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10 leading-relaxed">Aurelian Ananta Nexus delivers precision-engineered solutions across heavy machinery, energy, and infrastructure. Our seven pillars of excellence represent the pinnacle of industrial integrity and global scale.</p>
+<div class="hairline-divider w-full max-w-md"></div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- HEMM -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="construction">construction</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 01</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">HEMM</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">Heavy Earth Moving Machinery operations and maintenance with global-standard reliability for mining and construction sectors.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A professional high-angle shot of a massive yellow excavator operating in a large-scale open-pit mine during the golden hour." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh0fNBg5gxDsUTWVCeGhn4Km3ZR192cwW2FKfdDfSg6iOWwXbnv9znQTcgIAeOF06pBh9BnE5kpZ0n94fZ5gpIOQ0cWUAAiMYhaMtRBIWr63oqjrukmDGDZv-tCGXPjkrK1qDUpKgB5BEH-RksvHO-lKHzJ3wYVN5DJiaflDIs0IO0oeMR0Z8bsucerG-vuI9PQB7C_O2WGsPLsxsiIdGbTW7x7S0Kcwe1qESNscFobDIvF30Qv9sBAGwlYHcwYv29bY-kdymcbqtQ"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">VIEW SPECIFICATIONS <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Spare Parts -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="settings">settings</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 02</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">Spare Parts</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">Premium inventory management for heavy industries, ensuring minimal downtime through rapid logistics and OEM quality assurance.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A meticulously organized industrial warehouse featuring rows of high-precision metallic gears and machinery components." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3FY74r3yBFKUohyYGGiTenZ6C6zNrq2P3Oj8YKrVZmCslxYRHWD9CuX2BFy7cGMWqrU0sB2PSJF0llea0zvA3g1w4IwMsoHrWbxNGLlxfTB4Tlfg1D7C5lHmdorGg4ND4kPIfGIKuXD88kGhC6wSUBKgGlWTXPLQrP-F5Cw3scsknNB3UDsaVlg0QILuQn03POxlTkXdUXGhdUKXKVqQL_YZZ_yqLz-jlM6t3gaDqaKMB2Ka4qh9kSAUJUVBQ43pTHKXTBj39q8U1"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">EXPLORE CATALOG <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Manpower Management -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="groups">groups</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 03</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">Manpower</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">Strategic deployment of skilled technical professionals, managers, and specialized operators for large-scale industrial projects.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A diverse team of industrial engineers in white hard hats and professional attire gathered around a large-format blueprint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT0W4A_PwizLpAout8gwL_CWXkA6jvxV5spc2Cj9tzQnIKcntH1Dm5l753ION7k8pJSP_HMqZVrWYbsjIh08UgVf7yKYws7w-DApqXwzeeoXfCGErd2PFoA0XiyNQj4VafhTlxW1Y3E5j-CpzYhbNypOoqFlxBlQZqZwW36RHwgN9mzuoSJMG-mldSUzld71XkyjmvGKACXM6xhDqj85Z7Wi_NVriDMD0of8-94B6H_A6sj64JPcLCGf2WdImxYO7KZdViRRed5UgQ"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">WORKFORCE SOLUTIONS <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Trading -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="handshake">handshake</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 04</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">Trading</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">Global procurement and trade facilitation for industrial commodities and specialized heavy equipment components.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A global shipping terminal at twilight, with massive cranes and neatly stacked shipping containers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLoybz67A_CxZaFXLTCicLJsWhoMw1PbxEx2m1s2bhksAvBKEdSN1MCHtxvXVqbUf51COd4No9qbCDZhyFJj2NTfkdj89zVFhIPZUQZ8JNifrIiMWKDk-Oh4RoFku3Aypg4tXCFjTKKJOU1WGEZUXrNd6qibKDPrL85aWXxPKzR2bARLGVj_UBGxh1YXD5hOUsE7wjxE0ivtwxyf-S5Ped4MlyxbER3TuypWgqC2O3l1E6dVOLJG8XqMICTsNC1jS-dfMUn9jsB9Wy"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">TRADE SERVICES <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Civil Construction -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="architecture">architecture</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 05</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">Civil Construction</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">End-to-end infrastructure development, from site grading to complex structural engineering for industrial hubs.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A clean, minimalist view of a modern industrial concrete structure under construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmnelqJIanNgkDh3AIIF6ZHkQWMbMgOvK2W-HMqZ152j7S3gLo53afCRU8xQZucvuZ5Y-la4EKj3BFp8kGAz0Ah-9bwACdm67Yg_7jAAMBUfdHZPe05jI72WduEdtyjzoigM1aycoQAzVkO2PulJ5ZnA_cz7Bec8KAhmNcq6BJvW7p5Ey4AAjt4YS0YchfM-TsrhanI6MdgcEvF8T6duLZjyxS_qynTUJtVrbckb2dCKj7QBNWS92ClWi20_ZhJaBMt6EFK_2t0GL6"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">PROJECT PORTFOLIO <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Renewable Energy -->
+<div class="service-card group bg-surface-container-lowest border border-outline-variant p-10 transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="energy_savings_leaf">energy_savings_leaf</span>
+<span class="text-on-surface-variant/40 font-label-sm text-label-sm">PILLAR 06</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-5">Renewable Energy</h3>
+<p class="text-body-md text-on-surface-variant mb-8 h-24">Pioneering sustainable energy transitions through advanced wind, hydro, and hybrid renewable system integrations.</p>
+<div class="h-56 w-full overflow-hidden mb-8 rounded-sm">
+<img class="w-full h-full object-cover transition-all duration-700" data-alt="A row of majestic wind turbines standing on a verdant hillside." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpXpKf4Zf8iXeBJyGbpD9gNHOEOEr_XQLKgyoZf-myaKEC39VyhaxT8vj-Rx7J8-NNhG4JYhXJ-4rckx_AQQ5Qz70uwNv1KL3KIfMqTxzMPlIvgppO2EZLXVYx0qZlnzMqnfPZgeM5wAdIdHpW9nYoGoYzTZd7w32U9NNohcJWVlxlgeXD0xOcx6X5_TaVRYfMg9Cp7pzMUfKlG3Ambof749D65QyoSPwpIVo25fRyHoPhvYfPR-80kpFmoug5VthLeeO0rJlxfaoT"/>
+</div>
+<a class="text-secondary font-label-md text-label-md inline-flex items-center gap-2 group-hover:gap-4 transition-all" href="#">GREEN INITIATIVES <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Solar EPC (Promoted Card) -->
+<div class="service-card group lg:col-span-3 bg-surface-container-high border border-secondary p-16 transition-all duration-500 flex flex-col md:flex-row gap-16 items-center rounded-sm">
+<div class="flex-1 order-2 md:order-1">
+<div class="flex items-center gap-5 mb-8">
+<span class="material-symbols-outlined text-secondary text-6xl" data-icon="solar_power">solar_power</span>
+<span class="text-secondary font-label-md tracking-[0.3em] font-semibold">PREMIUM PILLAR 07</span>
+</div>
+<h3 class="text-headline-lg font-headline-lg text-primary mb-8 leading-tight">Solar EPC Excellence</h3>
+<p class="text-on-surface-variant mb-10 text-body-lg leading-relaxed">Specializing in Utility-scale Solar PV projects. From feasibility studies and engineering design to procurement and commissioning, we provide turnkey solutions for the global energy transition.</p>
+<div class="grid grid-cols-2 gap-12 mb-10 border-l-2 border-secondary pl-10">
+<div>
+<p class="text-on-surface-variant/60 font-label-sm mb-2 uppercase tracking-widest font-bold">CAPACITY</p>
+<p class="text-primary text-headline-sm font-bold">500MW+</p>
+</div>
+<div>
+<p class="text-on-surface-variant/60 font-label-sm mb-2 uppercase tracking-widest font-bold">EFFICIENCY</p>
+<p class="text-primary text-headline-sm font-bold">98.5%</p>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-primary/90 transition-all rounded-DEFAULT">Download Roadmap</button>
+</div>
+<div class="flex-1 w-full order-1 md:order-2 h-[450px]">
+<img class="w-full h-full object-cover transition-all duration-700 rounded-sm shadow-2xl" data-alt="An expansive aerial view of a state-of-the-art solar farm covering a desert landscape." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSJ5c68lZ18j_z70zKAi3Nlm5ywfKIrKeegDj8JBiDkAV6I-iPQisIvqh34jroZ7R0FbUWq9q9KEW_EpasDFcfiX9w_4_Blsj2wekzS-MxgR8j6xaQ8NszBKVZ4QN1sl2CusEODXJ3d9nUXkkQQ5ao4evXkHlVqxDRqS1H3a44WWzvJZtzkxjwH8Ek4Q8sb51u5IARt5ISrbBljJDk1wmgUZBwWMKL83yvu9rxlvERb4l0yj2u4iTtLshiZalDIVkh0_TqPC8XHEDo"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Detailed Catalog Interaction -->
+<section class="bg-surface-container py-24 border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-5">Technical Specifications</h2>
+<p class="text-on-surface-variant max-w-2xl text-body-lg">Our service delivery follows strict ISO-certified engineering protocols. Explore the depth of our technical capabilities below.</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 font-label-md text-label-md flex items-center gap-3 hover:bg-primary/90 transition-all rounded-DEFAULT">
+<span class="material-symbols-outlined">download</span> DOWNLOAD BROCHURE
+                </button>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant shadow-sm overflow-hidden rounded-sm">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-high border-b border-outline-variant">
+<th class="p-8 font-label-md text-label-md text-primary uppercase tracking-wider">SERVICE CATEGORY</th>
+<th class="p-8 font-label-md text-label-md text-primary uppercase tracking-wider">PRIMARY DOMAIN</th>
+<th class="p-8 font-label-md text-label-md text-primary uppercase tracking-wider">ENGINEERING STANDARD</th>
+<th class="p-8 font-label-md text-label-md text-primary uppercase tracking-wider">REGION</th>
+</tr>
+</thead>
+<tbody class="text-on-surface-variant divide-y divide-outline-variant">
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="p-8 font-semibold text-primary">HEMM Operations</td>
+<td class="p-8">Open-cast Mining</td>
+<td class="p-8">ISO 9001:2015</td>
+<td class="p-8 flex items-center gap-3">Pan-India <span class="dot-accent opacity-0 group-hover:opacity-100 transition-opacity"></span></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="p-8 font-semibold text-primary">Solar Utility EPC</td>
+<td class="p-8">Renewable Energy</td>
+<td class="p-8">IEC 61215</td>
+<td class="p-8 flex items-center gap-3">Global <span class="dot-accent opacity-0 group-hover:opacity-100 transition-opacity"></span></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors cursor-pointer group">
+<td class="p-8 font-semibold text-primary">Strategic Manpower</td>
+<td class="p-8">Resource Planning</td>
+<td class="p-8">SA 8000</td>
+<td class="p-8 flex items-center gap-3">MENA Region <span class="dot-accent opacity-0 group-hover:opacity-100 transition-opacity"></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-high text-on-surface border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop py-20 grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="flex flex-col gap-8">
+<div class="h-14 w-auto flex items-start mb-2">
+<img alt="Aurelian Ananta Nexus Logo" class="h-full w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Ru5JOQjyZaR92MKcfWMzwxs4i4nBrjAVhlBRbvcZdm-2n2ttdQZo02Kf_CA92x4Z6QIqdOxDOEngmdEqU3zVYCdODXW2LDKBRtJFJ9Mb2gAm14jHi4iogGEHPg0Ja5pUeacq2ickfdq_h1O1GVlGvYw9ps0ImBUP3aKMqV9IK4ltXT7hiHoyMJwJOSQVgsSKo_65Eli9FBOAU6Kf7eAOM5dPBPonWJ9mf5eASsK7eZlClaKMu9BwQzO9QEyHKugB_uba01ES9A5W"/>
+</div>
+<p class="text-body-md text-on-surface-variant leading-relaxed">Corporate Excellence through Technical Mastery. Leading the way in heavy industry and renewable energy sectors with precision and integrity.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">share</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">mail</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">language</span>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="font-label-md text-label-md text-secondary border-b border-outline-variant pb-3 mb-2 font-bold tracking-widest">QUICK LINKS</div>
+<div class="flex flex-col gap-4">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">HEMM Operations</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Solar EPC Projects</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Renewable Energy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Manpower Management</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="font-label-md text-label-md text-secondary border-b border-outline-variant pb-3 mb-2 font-bold tracking-widest">HEADQUARTERS</div>
+<div class="text-on-surface-variant leading-loose">
+                    906, CASA FLOREA, PALAVA DOWNTOWN,<br/>
+                    DOMBIVLI(E), MUMBAI-421204
+                </div>
+<div class="mt-4">
+<p class="text-primary font-bold text-lg">+91 73678 87552</p>
+<p class="text-on-surface-variant">info@aureliannexus.com</p>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop py-10 border-t border-outline-variant text-center">
+<p class="font-label-sm text-label-sm opacity-50 tracking-widest">© 2024 AURELIAN ANANTA NEXUS PVT. LTD. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-1000');
+            observer.observe(card);
+        });
+    </script>
+</body></html>
